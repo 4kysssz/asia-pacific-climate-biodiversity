@@ -33,68 +33,72 @@
     </script>
     <style>
         .earth-hero-gradient {
-            background: linear-gradient(135deg, #082F49 0%, #0C4A6E 45%, #14532D 100%);
+            background: linear-gradient(135deg, #082F49 0%, #0C4A6E 48%, #14532D 100%);
         }
         .region-tab-active {
             background-color: #14532D;
             color: #FFFFFF;
             border-color: #14532D;
+            box-shadow: 0 4px 12px rgba(20, 83, 45, 0.2);
         }
         .bar-fill {
             transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .card-hover {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 24px -8px rgba(12, 74, 110, 0.14);
         }
     </style>
 </head>
 <body class="bg-white text-slate-800 font-sans antialiased selection:bg-sky-100 selection:text-earthBlue">
 
-    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-sky-100">
-        <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
-            <a href="#" class="flex items-center gap-2.5 group">
-                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-oceanMid to-leafAccent text-white flex items-center justify-center shadow-sm">
-                    <i data-lucide="globe" class="w-5 h-5"></i>
-                </div>
-                <span class="font-serif font-bold text-lg tracking-tight text-earthBlue">Asia-Pacific Nature and Climate</span>
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-sky-100 shadow-xs">
+        <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
+            <a href="#" class="font-serif font-bold text-lg sm:text-xl tracking-tight text-earthBlue hover:text-earthGreen transition-colors">
+                Asia-Pacific Nature and Climate
             </a>
 
-            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+            <nav class="flex flex-wrap items-center gap-4 sm:gap-7 text-xs sm:text-sm font-semibold text-slate-600">
                 <a href="#basics" class="hover:text-earthBlue transition-colors">The Basics</a>
                 <a href="#regions" class="hover:text-earthBlue transition-colors">4 Sub-Regions</a>
-                <a href="#solutions" class="hover:text-earthBlue transition-colors">Solutions</a>
+                <a href="#solutions" class="hover:text-earthGreen transition-colors">Solutions</a>
                 <a href="#compare" class="hover:text-earthBlue transition-colors">Risk Chart</a>
                 <a href="#quotes" class="hover:text-earthBlue transition-colors">Words That Inspire</a>
                 <a href="#references" class="hover:text-earthBlue transition-colors">References</a>
             </nav>
-
-            <a href="#solutions" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-earthGreen text-white text-xs sm:text-sm font-semibold hover:bg-forestMid transition-colors shadow-sm">
-                <i data-lucide="sprout" class="w-4 h-4"></i>
-                <span>Take Action</span>
-            </a>
         </div>
     </header>
 
     <section class="earth-hero-gradient text-white py-16 md:py-24 px-5 border-b border-sky-900/20">
-        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div class="lg:col-span-7 space-y-6">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-white/15 border border-white/25 text-xs font-semibold tracking-wide text-sky-100">
+                    Regional Environmental Study
+                </span>
+
                 <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight tracking-tight text-white">
                     Biodiversity Loss and Climate Change in the Asia-Pacific
                 </h1>
 
                 <p class="text-base sm:text-lg text-sky-100 leading-relaxed max-w-2xl">
-                    A simple guide to how hotter weather, rising oceans, and habitat destruction affect nature and daily life across four key parts of our region: <strong class="text-white">East Asia</strong>, <strong class="text-white">South Asia</strong>, <strong class="text-white">Southeast Asia</strong>, and <strong class="text-white">Oceania</strong>.
+                    A clear guide to how hotter weather, rising oceans, and habitat destruction affect nature and daily life across four key parts of our region: <strong class="text-white">East Asia</strong>, <strong class="text-white">South Asia</strong>, <strong class="text-white">Southeast Asia</strong>, and <strong class="text-white">Oceania</strong>.
                 </p>
 
-                <div class="flex flex-wrap gap-3 pt-1">
-                    <a href="#regions" class="px-5 py-3 rounded-xl bg-white text-earthBlue text-sm font-bold hover:bg-sky-50 transition-colors shadow-sm">
+                <div class="flex flex-wrap gap-3.5 pt-2">
+                    <a href="#regions" class="px-6 py-3 rounded-xl bg-white text-earthBlue text-sm font-bold hover:bg-sky-50 transition-colors shadow-md">
                         Explore the 4 Sub-Regions
                     </a>
-                    <a href="#solutions" class="px-5 py-3 rounded-xl bg-leafAccent text-white border border-emerald-400/40 text-sm font-bold hover:bg-forestMid transition-colors">
-                        See Real Solutions
+                    <a href="#solutions" class="px-6 py-3 rounded-xl bg-leafAccent text-white border border-emerald-400/40 text-sm font-bold hover:bg-forestMid transition-colors shadow-md">
+                        View Solutions
                     </a>
                 </div>
             </div>
 
             <div class="lg:col-span-5">
-                <div class="bg-white/10 backdrop-blur-sm p-3.5 rounded-2xl border border-white/25 shadow-xl">
+                <div class="bg-white/10 backdrop-blur-sm p-4 rounded-2xl border border-white/25 shadow-2xl">
                     <div class="overflow-hidden rounded-xl bg-slate-900 aspect-[16/10]">
                         <img
                             src="https://images.unsplash.com/photo-1615092296061-e2ccfeb2f3d6?auto=format&fit=crop&w=1000&q=80"
@@ -104,7 +108,7 @@
                             class="w-full h-full object-cover"
                         >
                     </div>
-                    <p class="mt-2.5 text-xs text-sky-100 leading-relaxed">
+                    <p class="mt-3 text-xs text-sky-100 leading-relaxed">
                         <strong class="text-white">Picture Credit:</strong> Photo by <a href="https://unsplash.com/@mattpalmer" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">Matt Palmer</a> on <a href="https://unsplash.com/photos/forest-fire-during-daytime-K5KMcOiTgHw" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">Unsplash</a>. Extreme heat and dry forests trigger severe wildfires that destroy wildlife homes.
                     </p>
                 </div>
@@ -112,80 +116,81 @@
         </div>
     </section>
 
-    <section id="basics" class="py-16 md:py-20 px-5 max-w-6xl mx-auto">
-        <div class="max-w-3xl mb-10">
-            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-earthBlue">Understanding the Two Main Problems</h2>
-            <p class="text-slate-600 mt-2 text-base leading-relaxed">
-                Before looking at each sub-region, let us understand what these two words mean in simple terms and how they make each other worse.
+    <section id="basics" class="py-16 md:py-22 px-5 max-w-6xl mx-auto">
+        <div class="max-w-3xl mb-12">
+            <span class="text-xs font-bold uppercase tracking-wider text-oceanMid">Core Concepts</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-earthBlue mt-1">Understanding the Two Main Problems</h2>
+            <p class="text-slate-600 mt-2.5 text-base leading-relaxed">
+                Before looking at each sub-region, let us understand what these two terms mean in simple language and how they make each other worse.
             </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
-            <div class="bg-mintTint border border-emerald-200 rounded-2xl p-6 shadow-sm flex flex-col">
-                <div class="w-11 h-11 rounded-xl bg-leafAccent text-white flex items-center justify-center mb-4 shrink-0">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7 items-stretch">
+            <div class="card-hover bg-mintTint border border-emerald-200 rounded-2xl p-7 shadow-sm flex flex-col">
+                <div class="w-11 h-11 rounded-xl bg-leafAccent text-white flex items-center justify-center mb-5 shrink-0 shadow-xs">
                     <i data-lucide="trees" class="w-5 h-5"></i>
                 </div>
                 <h3 class="font-serif text-xl font-bold text-earthGreen">1. What Is Biodiversity Loss?</h3>
-                <p class="text-sm sm:text-base text-slate-700 mt-2.5 leading-relaxed flex-1">
-                    <strong>Biodiversity</strong> means all living things on Earth, including plants, animals, insects, and ocean life. <strong>Biodiversity loss</strong> happens when forests are cut down, rivers get polluted, and animal species disappear forever.
+                <p class="text-sm sm:text-base text-slate-700 mt-3 leading-relaxed flex-1">
+                    According to IPBES, <strong>biodiversity loss</strong> is the drop in variety among living things—genes, species, and ecosystems—caused by habitat destruction, pollution, and species dying out. In the Asia-Pacific, fast city growth and farm expansion are shrinking forests, wetlands, and coral reefs.
                 </p>
             </div>
 
-            <div class="bg-skyTint border border-sky-200 rounded-2xl p-6 shadow-sm flex flex-col">
-                <div class="w-11 h-11 rounded-xl bg-oceanMid text-white flex items-center justify-center mb-4 shrink-0">
+            <div class="card-hover bg-skyTint border border-sky-200 rounded-2xl p-7 shadow-sm flex flex-col">
+                <div class="w-11 h-11 rounded-xl bg-oceanMid text-white flex items-center justify-center mb-5 shrink-0 shadow-xs">
                     <i data-lucide="thermometer-sun" class="w-5 h-5"></i>
                 </div>
                 <h3 class="font-serif text-xl font-bold text-earthBlue">2. What Is Climate Change?</h3>
-                <p class="text-sm sm:text-base text-slate-700 mt-2.5 leading-relaxed flex-1">
-                    <strong>Climate change</strong> is the long-term warming of our planet caused by burning coal, oil, and gas. This trapped heat brings stronger typhoons, longer droughts, melting mountain ice, and higher ocean levels.
+                <p class="text-sm sm:text-base text-slate-700 mt-3 leading-relaxed flex-1">
+                    According to the IPCC, <strong>climate change</strong> is a lasting shift in Earth's weather and climate patterns over decades or longer, driven largely by human greenhouse gas emissions from burning fossil fuels. This trapped heat brings stronger storms, heatwaves, melting ice, and rising seas.
                 </p>
             </div>
 
-            <div class="bg-white border-2 border-sky-200 rounded-2xl p-6 shadow-sm flex flex-col">
-                <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-earthBlue to-earthGreen text-white flex items-center justify-center mb-4 shrink-0">
+            <div class="card-hover bg-white border-2 border-sky-200 rounded-2xl p-7 shadow-sm flex flex-col">
+                <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-earthBlue to-earthGreen text-white flex items-center justify-center mb-5 shrink-0 shadow-xs">
                     <i data-lucide="refresh-cw" class="w-5 h-5"></i>
                 </div>
-                <h3 class="font-serif text-xl font-bold text-slate-900">3. How Biodiversity Loss and Climate Change Are Connected</h3>
-                <p class="text-sm sm:text-base text-slate-700 mt-2.5 leading-relaxed flex-1">
-                    Healthy trees and oceans soak up heat-trapping gases. When climate change burns forests and kills coral reefs, nature loses its power to cool the Earth, which makes global warming happen even faster.
+                <h3 class="font-serif text-xl font-bold text-slate-900">3. How Both Problems Connect</h3>
+                <p class="text-sm sm:text-base text-slate-700 mt-3 leading-relaxed flex-1">
+                    According to IPBES and IPCC assessments, climate change already shifts where wildlife lives and worsens extreme weather, while losing forests and healthy ecosystems weakens nature's ability to store carbon and protect communities—making both problems harder to solve.
                 </p>
             </div>
         </div>
     </section>
 
-    <section id="regions" class="py-16 md:py-20 px-5 bg-skyTint/70 border-y border-sky-100">
+    <section id="regions" class="py-16 md:py-22 px-5 bg-skyTint/70 border-y border-sky-100">
         <div class="max-w-6xl mx-auto">
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
                 <div>
                     <span class="text-xs font-bold uppercase tracking-wider text-oceanMid">Regional Breakdown</span>
                     <h2 class="font-serif text-2xl sm:text-3xl font-bold text-earthBlue mt-1">The 4 Sub-Regions of the Asia-Pacific</h2>
-                    <p class="text-slate-600 mt-2 max-w-2xl text-sm sm:text-base">
-                        Click a button below to focus on one sub-region or view all four together. Every picture shows a real environmental problem in that area.
+                    <p class="text-slate-600 mt-2 max-w-2xl text-sm sm:text-base leading-relaxed">
+                        Select a sub-region below to focus on its specific environmental challenges, or view all four areas side by side.
                     </p>
                 </div>
 
                 <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter Asia-Pacific sub-regions">
-                    <button onclick="showRegion('all')" id="tab-all" class="region-tab-active px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold border border-slate-300 transition-colors">
+                    <button onclick="showRegion('all')" id="tab-all" class="region-tab-active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-slate-300 transition-all">
                         All 4 Sub-Regions
                     </button>
-                    <button onclick="showRegion('east-asia')" id="tab-east-asia" class="bg-white text-slate-700 hover:bg-mintTint px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold border border-sky-200 transition-colors">
+                    <button onclick="showRegion('east-asia')" id="tab-east-asia" class="bg-white text-slate-700 hover:bg-mintTint px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-sky-200 transition-all">
                         1. East Asia
                     </button>
-                    <button onclick="showRegion('south-asia')" id="tab-south-asia" class="bg-white text-slate-700 hover:bg-mintTint px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold border border-sky-200 transition-colors">
+                    <button onclick="showRegion('south-asia')" id="tab-south-asia" class="bg-white text-slate-700 hover:bg-mintTint px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-sky-200 transition-all">
                         2. South Asia
                     </button>
-                    <button onclick="showRegion('southeast-asia')" id="tab-southeast-asia" class="bg-white text-slate-700 hover:bg-mintTint px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold border border-sky-200 transition-colors">
+                    <button onclick="showRegion('southeast-asia')" id="tab-southeast-asia" class="bg-white text-slate-700 hover:bg-mintTint px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-sky-200 transition-all">
                         3. Southeast Asia
                     </button>
-                    <button onclick="showRegion('oceania')" id="tab-oceania" class="bg-white text-slate-700 hover:bg-mintTint px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold border border-sky-200 transition-colors">
+                    <button onclick="showRegion('oceania')" id="tab-oceania" class="bg-white text-slate-700 hover:bg-mintTint px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-sky-200 transition-all">
                         4. Oceania
                     </button>
                 </div>
             </div>
 
-            <div id="region-grid" class="grid grid-cols-1 md:grid-cols-2 gap-7 items-stretch">
+            <div id="region-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
 
-                <article data-region="east-asia" class="region-card bg-white border border-sky-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+                <article data-region="east-asia" class="region-card card-hover bg-white border border-sky-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
                     <div class="h-56 bg-slate-900 overflow-hidden relative shrink-0">
                         <img
                             src="https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?auto=format&fit=crop&w=900&q=80"
@@ -194,39 +199,39 @@
                             alt="Factory smokestacks releasing thick smoke and air pollution into the sky"
                             class="w-full h-full object-cover"
                         >
-                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-earthBlue/95 text-white text-xs font-bold shadow">
+                        <span class="absolute top-3.5 left-3.5 px-3.5 py-1 rounded-full bg-earthBlue/95 text-white text-xs font-bold shadow">
                             1. East Asia
                         </span>
                     </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                    <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
                         <div>
                             <p class="text-xs font-semibold text-oceanMid uppercase tracking-wide">
                                 China, Japan, South Korea, North Korea, Mongolia, Taiwan
                             </p>
-                            <h3 class="font-serif text-xl font-bold text-slate-900 mt-1">
+                            <h3 class="font-serif text-xl font-bold text-slate-900 mt-1.5">
                                 Smog, Dry Grasslands, and Hotter Seas
                             </h3>
                             <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
                                 Heavy factory pollution and fast city growth warm the air and shrink green spaces. In Mongolia and northern China, dry weather turns green grasslands into sandy deserts.
                             </p>
-                            <ul class="mt-3.5 space-y-2 text-sm text-slate-700">
-                                <li class="flex items-start gap-2">
+                            <ul class="mt-4 space-y-2.5 text-sm text-slate-700">
+                                <li class="flex items-start gap-2.5">
                                     <i data-lucide="alert-circle" class="w-4 h-4 text-oceanMid shrink-0 mt-0.5"></i>
                                     <span><strong>Climate Problem:</strong> Stronger summer heatwaves, heavy city smog, and harsh typhoons along the coast.</span>
                                 </li>
-                                <li class="flex items-start gap-2">
+                                <li class="flex items-start gap-2.5">
                                     <i data-lucide="alert-triangle" class="w-4 h-4 text-leafAccent shrink-0 mt-0.5"></i>
                                     <span><strong>Wildlife at Risk:</strong> Giant Pandas, Snow Leopards, and migratory sea birds losing wetland stops.</span>
                                 </li>
                             </ul>
                         </div>
-                        <div class="pt-3 border-t border-slate-100 text-xs text-slate-500">
+                        <div class="pt-3.5 border-t border-slate-100 text-xs text-slate-500">
                             <strong>Picture Credit:</strong> Photo by <a href="https://unsplash.com/@chrisleboutillier" target="_blank" rel="noopener noreferrer" class="text-oceanMid underline hover:text-earthBlue">Chris LeBoutillier</a> on <a href="https://unsplash.com/photos/smoke-coming-out-from-factory-pipes-c7TrdZ4sYK0" target="_blank" rel="noopener noreferrer" class="text-oceanMid underline hover:text-earthBlue">Unsplash</a>.
                         </div>
                     </div>
                 </article>
 
-                <article data-region="south-asia" class="region-card bg-white border border-sky-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+                <article data-region="south-asia" class="region-card card-hover bg-white border border-sky-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
                     <div class="h-56 bg-slate-900 overflow-hidden relative shrink-0">
                         <img
                             src="https://images.unsplash.com/photo-1547683905-f686c993aae5?auto=format&fit=crop&w=900&q=80"
@@ -235,39 +240,39 @@
                             alt="Deep brown floodwater covering roads and homes after extreme monsoon rains"
                             class="w-full h-full object-cover"
                         >
-                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-earthGreen/95 text-white text-xs font-bold shadow">
+                        <span class="absolute top-3.5 left-3.5 px-3.5 py-1 rounded-full bg-earthGreen/95 text-white text-xs font-bold shadow">
                             2. South Asia
                         </span>
                     </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                    <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
                         <div>
                             <p class="text-xs font-semibold text-leafAccent uppercase tracking-wide">
                                 India, Bangladesh, Pakistan, Nepal, Sri Lanka, Bhutan, Maldives
                             </p>
-                            <h3 class="font-serif text-xl font-bold text-slate-900 mt-1">
+                            <h3 class="font-serif text-xl font-bold text-slate-900 mt-1.5">
                                 Melting Mountain Ice and Severe Monsoon Floods
                             </h3>
                             <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
                                 Warm temperatures are melting glaciers in the Himalayas faster than ever. This sends sudden floodwater into major rivers while low-lying coastal towns face rising seawater.
                             </p>
-                            <ul class="mt-3.5 space-y-2 text-sm text-slate-700">
-                                <li class="flex items-start gap-2">
+                            <ul class="mt-4 space-y-2.5 text-sm text-slate-700">
+                                <li class="flex items-start gap-2.5">
                                     <i data-lucide="alert-circle" class="w-4 h-4 text-oceanMid shrink-0 mt-0.5"></i>
                                     <span><strong>Climate Problem:</strong> Deadly heatwaves, extreme monsoon floods, and sinking river deltas in Bangladesh.</span>
                                 </li>
-                                <li class="flex items-start gap-2">
+                                <li class="flex items-start gap-2.5">
                                     <i data-lucide="alert-triangle" class="w-4 h-4 text-leafAccent shrink-0 mt-0.5"></i>
                                     <span><strong>Wildlife at Risk:</strong> Bengal Tigers in the Sundarbans mangroves, Asian Elephants, and River Dolphins.</span>
                                 </li>
                             </ul>
                         </div>
-                        <div class="pt-3 border-t border-slate-100 text-xs text-slate-500">
+                        <div class="pt-3.5 border-t border-slate-100 text-xs text-slate-500">
                             <strong>Picture Credit:</strong> Photo by <a href="https://unsplash.com/@pok_rie" target="_blank" rel="noopener noreferrer" class="text-oceanMid underline hover:text-earthBlue">Pok Rie</a> on <a href="https://unsplash.com/photos/aerial-view-of-city-buildings-near-body-of-water-during-daytime-9s4b5w6k7l8" target="_blank" rel="noopener noreferrer" class="text-oceanMid underline hover:text-earthBlue">Unsplash</a>.
                         </div>
                     </div>
                 </article>
 
-                <article data-region="southeast-asia" class="region-card bg-white border border-sky-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+                <article data-region="southeast-asia" class="region-card card-hover bg-white border border-sky-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
                     <div class="h-56 bg-slate-900 overflow-hidden relative shrink-0">
                         <img
                             src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=80"
@@ -276,39 +281,39 @@
                             alt="Cleared forest hillside showing cut tree stumps and soil erosion from deforestation"
                             class="w-full h-full object-cover"
                         >
-                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-earthGreen/95 text-white text-xs font-bold shadow">
+                        <span class="absolute top-3.5 left-3.5 px-3.5 py-1 rounded-full bg-earthGreen/95 text-white text-xs font-bold shadow">
                             3. Southeast Asia
                         </span>
                     </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                    <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
                         <div>
                             <p class="text-xs font-semibold text-leafAccent uppercase tracking-wide">
                                 Philippines, Indonesia, Malaysia, Thailand, Vietnam, Singapore, and neighbors
                             </p>
-                            <h3 class="font-serif text-xl font-bold text-slate-900 mt-1">
+                            <h3 class="font-serif text-xl font-bold text-slate-900 mt-1.5">
                                 Rainforest Clearing and Super Typhoons
                             </h3>
                             <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
                                 Southeast Asia holds ancient rainforests and rich coral seas. Clearing trees for farms and cities destroys animal homes and removes natural shields against storms.
                             </p>
-                            <ul class="mt-3.5 space-y-2 text-sm text-slate-700">
-                                <li class="flex items-start gap-2">
+                            <ul class="mt-4 space-y-2.5 text-sm text-slate-700">
+                                <li class="flex items-start gap-2.5">
                                     <i data-lucide="alert-circle" class="w-4 h-4 text-oceanMid shrink-0 mt-0.5"></i>
                                     <span><strong>Climate Problem:</strong> Stronger super typhoons, landslides, and coastal flooding in island nations.</span>
                                 </li>
-                                <li class="flex items-start gap-2">
+                                <li class="flex items-start gap-2.5">
                                     <i data-lucide="alert-triangle" class="w-4 h-4 text-leafAccent shrink-0 mt-0.5"></i>
                                     <span><strong>Wildlife at Risk:</strong> Orangutans in Borneo and Sumatra, Philippine Eagles, and Coral Triangle fish.</span>
                                 </li>
                             </ul>
                         </div>
-                        <div class="pt-3 border-t border-slate-100 text-xs text-slate-500">
+                        <div class="pt-3.5 border-t border-slate-100 text-xs text-slate-500">
                             <strong>Picture Credit:</strong> Photo by <a href="https://unsplash.com/@jplenio" target="_blank" rel="noopener noreferrer" class="text-oceanMid underline hover:text-earthBlue">Johannes Plenio</a> on <a href="https://unsplash.com/photos/brown-tree-logs-on-ground-under-gray-sky-8w7v6u5t4r3" target="_blank" rel="noopener noreferrer" class="text-oceanMid underline hover:text-earthBlue">Unsplash</a>.
                         </div>
                     </div>
                 </article>
 
-                <article data-region="oceania" class="region-card bg-white border border-sky-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+                <article data-region="oceania" class="region-card card-hover bg-white border border-sky-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
                     <div class="h-56 bg-slate-900 overflow-hidden relative shrink-0">
                         <img
                             src="https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=900&q=80"
@@ -317,33 +322,33 @@
                             alt="Pale bleached coral reef suffering from warm ocean temperatures"
                             class="w-full h-full object-cover"
                         >
-                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-earthBlue/95 text-white text-xs font-bold shadow">
+                        <span class="absolute top-3.5 left-3.5 px-3.5 py-1 rounded-full bg-earthBlue/95 text-white text-xs font-bold shadow">
                             4. Oceania
                         </span>
                     </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                    <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
                         <div>
                             <p class="text-xs font-semibold text-oceanMid uppercase tracking-wide">
                                 Australia, New Zealand, Papua New Guinea, Fiji, Samoa, Tuvalu, and Pacific Islands
                             </p>
-                            <h3 class="font-serif text-xl font-bold text-slate-900 mt-1">
+                            <h3 class="font-serif text-xl font-bold text-slate-900 mt-1.5">
                                 Rising Ocean Water and Coral Bleaching
                             </h3>
                             <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
                                 Warm ocean water causes colorful coral reefs to turn white and die. At the same time, rising sea levels wash salty water into island farms and freshwater wells.
                             </p>
-                            <ul class="mt-3.5 space-y-2 text-sm text-slate-700">
-                                <li class="flex items-start gap-2">
+                            <ul class="mt-4 space-y-2.5 text-sm text-slate-700">
+                                <li class="flex items-start gap-2.5">
                                     <i data-lucide="alert-circle" class="w-4 h-4 text-oceanMid shrink-0 mt-0.5"></i>
                                     <span><strong>Climate Problem:</strong> Coastal erosion threatening low islands like Tuvalu and Kiribati, plus bushfires in Australia.</span>
                                 </li>
-                                <li class="flex items-start gap-2">
+                                <li class="flex items-start gap-2.5">
                                     <i data-lucide="alert-triangle" class="w-4 h-4 text-leafAccent shrink-0 mt-0.5"></i>
                                     <span><strong>Wildlife at Risk:</strong> Great Barrier Reef corals, Sea Turtles, Koalas, and rare island birds.</span>
                                 </li>
                             </ul>
                         </div>
-                        <div class="pt-3 border-t border-slate-100 text-xs text-slate-500">
+                        <div class="pt-3.5 border-t border-slate-100 text-xs text-slate-500">
                             <strong>Picture Credit:</strong> Photo by <a href="https://unsplash.com/@francesco_ungaro" target="_blank" rel="noopener noreferrer" class="text-oceanMid underline hover:text-earthBlue">Francesco Ungaro</a> on <a href="https://unsplash.com/photos/white-and-brown-coral-reef-under-water-5a4b3c2d1e0" target="_blank" rel="noopener noreferrer" class="text-oceanMid underline hover:text-earthBlue">Unsplash</a>.
                         </div>
                     </div>
@@ -353,17 +358,17 @@
         </div>
     </section>
 
-    <section id="solutions" class="py-16 md:py-20 px-5 max-w-6xl mx-auto">
-        <div class="max-w-3xl mb-10">
-            <span class="text-xs font-bold uppercase tracking-wider text-leafAccent">Hope and Real Action</span>
+    <section id="solutions" class="py-16 md:py-22 px-5 max-w-6xl mx-auto">
+        <div class="max-w-3xl mb-12">
+            <span class="text-xs font-bold uppercase tracking-wider text-leafAccent">Practical Action</span>
             <h2 class="font-serif text-2xl sm:text-3xl font-bold text-earthGreen mt-1">Solutions to Protect Our Earth</h2>
-            <p class="text-slate-600 mt-2 text-base leading-relaxed">
-                Across East Asia, South Asia, Southeast Asia, and Oceania, communities and young people are using practical solutions to heal nature and slow down climate change.
+            <p class="text-slate-600 mt-2.5 text-base leading-relaxed">
+                Across East Asia, South Asia, Southeast Asia, and Oceania, communities and young people are using practical solutions to restore nature and slow down climate change.
             </p>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
-            <div class="bg-mintTint border border-emerald-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 items-stretch">
+            <div class="card-hover bg-mintTint border border-emerald-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
                 <div class="h-44 bg-emerald-900 overflow-hidden shrink-0">
                     <img
                         src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=900&q=80"
@@ -373,9 +378,9 @@
                         class="w-full h-full object-cover"
                     >
                 </div>
-                <div class="p-5 flex-1 flex flex-col justify-between">
+                <div class="p-6 flex-1 flex flex-col justify-between">
                     <div>
-                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-100 text-earthGreen text-xs font-bold mb-2">Solution 1</span>
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-100 text-earthGreen text-xs font-bold mb-2.5">Solution 1</span>
                         <h3 class="font-serif text-lg font-bold text-earthGreen">Replant Forests and Mangroves</h3>
                         <p class="text-sm text-slate-700 mt-2 leading-relaxed">
                             Planting mangrove trees along coastlines blocks big storm waves, shelters baby fish, and absorbs harmful carbon from the air.
@@ -387,7 +392,7 @@
                 </div>
             </div>
 
-            <div class="bg-skyTint border border-sky-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+            <div class="card-hover bg-skyTint border border-sky-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
                 <div class="h-44 bg-sky-900 overflow-hidden shrink-0">
                     <img
                         src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80"
@@ -397,9 +402,9 @@
                         class="w-full h-full object-cover"
                     >
                 </div>
-                <div class="p-5 flex-1 flex flex-col justify-between">
+                <div class="p-6 flex-1 flex flex-col justify-between">
                     <div>
-                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-sky-100 text-earthBlue text-xs font-bold mb-2">Solution 2</span>
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-sky-100 text-earthBlue text-xs font-bold mb-2.5">Solution 2</span>
                         <h3 class="font-serif text-lg font-bold text-earthBlue">Switch to Clean Solar and Wind Power</h3>
                         <p class="text-sm text-slate-700 mt-2 leading-relaxed">
                             Replacing dirty coal plants with clean sunshine and wind power keeps the air fresh and stops extra heat from building up in our atmosphere.
@@ -411,7 +416,7 @@
                 </div>
             </div>
 
-            <div class="bg-mintTint border border-emerald-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+            <div class="card-hover bg-mintTint border border-emerald-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
                 <div class="h-44 bg-teal-900 overflow-hidden shrink-0">
                     <img
                         src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=900&q=80"
@@ -421,9 +426,9 @@
                         class="w-full h-full object-cover"
                     >
                 </div>
-                <div class="p-5 flex-1 flex flex-col justify-between">
+                <div class="p-6 flex-1 flex flex-col justify-between">
                     <div>
-                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-100 text-earthGreen text-xs font-bold mb-2">Solution 3</span>
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-100 text-earthGreen text-xs font-bold mb-2.5">Solution 3</span>
                         <h3 class="font-serif text-lg font-bold text-earthGreen">Protect Oceans and Coral Sanctuaries</h3>
                         <p class="text-sm text-slate-700 mt-2 leading-relaxed">
                             Creating safe marine parks stops destructive fishing and gives coral reefs, sea turtles, and whales a safe place to recover and grow.
@@ -435,7 +440,7 @@
                 </div>
             </div>
 
-            <div class="bg-skyTint border border-sky-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+            <div class="card-hover bg-skyTint border border-sky-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
                 <div class="h-44 bg-sky-900 overflow-hidden shrink-0">
                     <img
                         src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=900&q=80"
@@ -445,9 +450,9 @@
                         class="w-full h-full object-cover"
                     >
                 </div>
-                <div class="p-5 flex-1 flex flex-col justify-between">
+                <div class="p-6 flex-1 flex flex-col justify-between">
                     <div>
-                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-sky-100 text-earthBlue text-xs font-bold mb-2">Solution 4</span>
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-sky-100 text-earthBlue text-xs font-bold mb-2.5">Solution 4</span>
                         <h3 class="font-serif text-lg font-bold text-earthBlue">Reduce Plastic and Recycle Waste</h3>
                         <p class="text-sm text-slate-700 mt-2 leading-relaxed">
                             Using reusable water bottles, eco-bags, and sorting trash stops harmful plastic from choking rivers, beaches, and sea animals.
@@ -459,7 +464,7 @@
                 </div>
             </div>
 
-            <div class="bg-mintTint border border-emerald-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+            <div class="card-hover bg-mintTint border border-emerald-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
                 <div class="h-44 bg-emerald-900 overflow-hidden shrink-0">
                     <img
                         src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=900&q=80"
@@ -469,9 +474,9 @@
                         class="w-full h-full object-cover"
                     >
                 </div>
-                <div class="p-5 flex-1 flex flex-col justify-between">
+                <div class="p-6 flex-1 flex flex-col justify-between">
                     <div>
-                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-100 text-earthGreen text-xs font-bold mb-2">Solution 5</span>
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-100 text-earthGreen text-xs font-bold mb-2.5">Solution 5</span>
                         <h3 class="font-serif text-lg font-bold text-earthGreen">Eco-Friendly Farming and Food Habits</h3>
                         <p class="text-sm text-slate-700 mt-2 leading-relaxed">
                             Growing crops without harsh chemicals, saving rainwater, and avoiding food waste protects soil health, bees, and local forests.
@@ -483,7 +488,7 @@
                 </div>
             </div>
 
-            <div class="bg-skyTint border border-sky-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+            <div class="card-hover bg-skyTint border border-sky-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
                 <div class="h-44 bg-sky-900 overflow-hidden shrink-0">
                     <img
                         src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=80"
@@ -493,9 +498,9 @@
                         class="w-full h-full object-cover"
                     >
                 </div>
-                <div class="p-5 flex-1 flex flex-col justify-between">
+                <div class="p-6 flex-1 flex flex-col justify-between">
                     <div>
-                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-sky-100 text-earthBlue text-xs font-bold mb-2">Solution 6</span>
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-sky-100 text-earthBlue text-xs font-bold mb-2.5">Solution 6</span>
                         <h3 class="font-serif text-lg font-bold text-earthBlue">Build Flood-Safe and Green Cities</h3>
                         <p class="text-sm text-slate-700 mt-2 leading-relaxed">
                             Adding city parks, rooftop gardens, clean buses, and strong flood barriers cools down hot neighborhoods and keeps families safe during storms.
@@ -509,28 +514,28 @@
         </div>
     </section>
 
-    <section id="compare" class="py-16 md:py-20 px-5 bg-mintTint/60 border-y border-emerald-100">
+    <section id="compare" class="py-16 md:py-22 px-5 bg-mintTint/60 border-y border-emerald-100">
         <div class="max-w-4xl mx-auto">
-            <div class="bg-white border border-sky-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+            <div class="bg-white border border-sky-200 rounded-2xl p-6 sm:p-9 shadow-sm">
                 <span class="text-xs font-bold uppercase tracking-wider text-oceanMid">Quick Visual Summary</span>
                 <h2 class="font-serif text-2xl sm:text-3xl font-bold text-earthBlue mt-1">Compare Risks Across the 4 Sub-Regions</h2>
-                <p class="text-sm sm:text-base text-slate-600 mt-1">Click a problem below to compare how strongly it affects each sub-region.</p>
+                <p class="text-sm sm:text-base text-slate-600 mt-1.5">Click a problem below to compare how strongly it affects each sub-region.</p>
 
-                <div class="flex flex-wrap gap-2 mt-5">
-                    <button onclick="changeChart('sea')" id="metric-sea" class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-earthBlue text-white transition-colors">
+                <div class="flex flex-wrap gap-2.5 mt-6">
+                    <button onclick="changeChart('sea')" id="metric-sea" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-earthBlue text-white transition-colors">
                         Rising Seas and Storms
                     </button>
-                    <button onclick="changeChart('forest')" id="metric-forest" class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-skyTint text-earthBlue border border-sky-200 hover:bg-sky-100 transition-colors">
+                    <button onclick="changeChart('forest')" id="metric-forest" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-skyTint text-earthBlue border border-sky-200 hover:bg-sky-100 transition-colors">
                         Forest and Habitat Loss
                     </button>
-                    <button onclick="changeChart('heat')" id="metric-heat" class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-skyTint text-earthBlue border border-sky-200 hover:bg-sky-100 transition-colors">
+                    <button onclick="changeChart('heat')" id="metric-heat" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-skyTint text-earthBlue border border-sky-200 hover:bg-sky-100 transition-colors">
                         Extreme Heat and Coral Bleaching
                     </button>
                 </div>
 
-                <div class="mt-6 space-y-4">
+                <div class="mt-7 space-y-5">
                     <div>
-                        <div class="flex justify-between text-xs sm:text-sm font-bold mb-1">
+                        <div class="flex justify-between text-xs sm:text-sm font-bold mb-1.5">
                             <span class="text-slate-700">1. East Asia</span>
                             <span id="val-ea" class="text-earthBlue">High (78%)</span>
                         </div>
@@ -540,7 +545,7 @@
                     </div>
 
                     <div>
-                        <div class="flex justify-between text-xs sm:text-sm font-bold mb-1">
+                        <div class="flex justify-between text-xs sm:text-sm font-bold mb-1.5">
                             <span class="text-slate-700">2. South Asia</span>
                             <span id="val-sa" class="text-earthGreen">Very High (90%)</span>
                         </div>
@@ -550,7 +555,7 @@
                     </div>
 
                     <div>
-                        <div class="flex justify-between text-xs sm:text-sm font-bold mb-1">
+                        <div class="flex justify-between text-xs sm:text-sm font-bold mb-1.5">
                             <span class="text-slate-700">3. Southeast Asia</span>
                             <span id="val-sea" class="text-earthGreen">Very High (92%)</span>
                         </div>
@@ -560,7 +565,7 @@
                     </div>
 
                     <div>
-                        <div class="flex justify-between text-xs sm:text-sm font-bold mb-1">
+                        <div class="flex justify-between text-xs sm:text-sm font-bold mb-1.5">
                             <span class="text-slate-700">4. Oceania</span>
                             <span id="val-oc" class="text-earthBlue">Critical (96%)</span>
                         </div>
@@ -570,24 +575,24 @@
                     </div>
                 </div>
 
-                <p id="chart-note" class="mt-6 text-xs sm:text-sm text-slate-600 bg-skyTint border border-sky-100 p-3.5 rounded-xl leading-relaxed">
+                <p id="chart-note" class="mt-6 text-xs sm:text-sm text-slate-600 bg-skyTint border border-sky-100 p-4 rounded-xl leading-relaxed">
                     <strong>Note:</strong> Oceania's small island nations and Southeast Asia's long coastlines face the highest danger from rising ocean water and stronger typhoons.
                 </p>
             </div>
         </div>
     </section>
 
-    <section id="quotes" class="py-16 md:py-20 px-5 max-w-6xl mx-auto">
-        <div class="max-w-3xl mb-10">
-            <span class="text-xs font-bold uppercase tracking-wider text-oceanMid">Words That Inspire</span>
+    <section id="quotes" class="py-16 md:py-22 px-5 max-w-6xl mx-auto">
+        <div class="max-w-3xl mb-12">
+            <span class="text-xs font-bold uppercase tracking-wider text-oceanMid">Environmental Voices</span>
             <h2 class="font-serif text-2xl sm:text-3xl font-bold text-earthBlue mt-1">Words That Inspire</h2>
             <p class="text-slate-600 mt-2 text-base">
                 Famous words from scientists, conservationists, and world leaders on why protecting biodiversity and our climate matters.
             </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
-            <blockquote class="bg-white border border-sky-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 items-stretch">
+            <blockquote class="card-hover bg-white border border-sky-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
                 <div>
                     <i data-lucide="quote" class="w-7 h-7 text-oceanMid/40 mb-3"></i>
                     <p class="font-serif text-base sm:text-lg text-slate-800 italic leading-relaxed">
@@ -600,7 +605,7 @@
                 </footer>
             </blockquote>
 
-            <blockquote class="bg-white border border-emerald-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
+            <blockquote class="card-hover bg-white border border-emerald-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
                 <div>
                     <i data-lucide="quote" class="w-7 h-7 text-leafAccent/40 mb-3"></i>
                     <p class="font-serif text-base sm:text-lg text-slate-800 italic leading-relaxed">
@@ -613,7 +618,7 @@
                 </footer>
             </blockquote>
 
-            <blockquote class="bg-white border border-sky-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
+            <blockquote class="card-hover bg-white border border-sky-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
                 <div>
                     <i data-lucide="quote" class="w-7 h-7 text-oceanMid/40 mb-3"></i>
                     <p class="font-serif text-base sm:text-lg text-slate-800 italic leading-relaxed">
@@ -626,7 +631,7 @@
                 </footer>
             </blockquote>
 
-            <blockquote class="bg-white border border-emerald-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
+            <blockquote class="card-hover bg-white border border-emerald-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
                 <div>
                     <i data-lucide="quote" class="w-7 h-7 text-leafAccent/40 mb-3"></i>
                     <p class="font-serif text-base sm:text-lg text-slate-800 italic leading-relaxed">
@@ -639,7 +644,7 @@
                 </footer>
             </blockquote>
 
-            <blockquote class="bg-white border border-sky-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between md:col-span-2 lg:col-span-2">
+            <blockquote class="card-hover bg-white border border-sky-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between md:col-span-2 lg:col-span-2">
                 <div>
                     <i data-lucide="quote" class="w-7 h-7 text-oceanMid/40 mb-3"></i>
                     <p class="font-serif text-base sm:text-lg text-slate-800 italic leading-relaxed">
@@ -654,7 +659,7 @@
         </div>
     </section>
 
-    <section id="references" class="py-16 md:py-20 px-5 bg-skyTint/50 border-t border-sky-100">
+    <section id="references" class="py-16 md:py-22 px-5 bg-skyTint/50 border-t border-sky-100">
         <div class="max-w-6xl mx-auto">
             <div class="mb-10">
                 <span class="text-xs font-bold uppercase tracking-wider text-oceanMid">Sources and Attributions</span>
@@ -665,7 +670,7 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
-                <div class="bg-white border border-sky-200 rounded-2xl p-6 shadow-sm">
+                <div class="bg-white border border-sky-200 rounded-2xl p-6 sm:p-7 shadow-sm">
                     <h3 class="font-serif text-lg font-bold text-earthBlue flex items-center gap-2">
                         <i data-lucide="book-open" class="w-5 h-5 text-oceanMid"></i>
                         <span>Information References</span>
@@ -706,7 +711,7 @@
                     </ol>
                 </div>
 
-                <div class="bg-white border border-emerald-200 rounded-2xl p-6 shadow-sm">
+                <div class="bg-white border border-emerald-200 rounded-2xl p-6 sm:p-7 shadow-sm">
                     <h3 class="font-serif text-lg font-bold text-earthGreen flex items-center gap-2">
                         <i data-lucide="camera" class="w-5 h-5 text-leafAccent"></i>
                         <span>Picture Credits (Unsplash Open License)</span>
@@ -752,13 +757,10 @@
     </section>
 
     <footer class="earth-hero-gradient text-white py-8 px-5 border-t border-sky-900/20">
-        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-            <div class="flex items-center gap-2.5">
-                <i data-lucide="globe" class="w-5 h-5 text-emerald-300"></i>
-                <span class="font-serif font-bold text-base">Asia-Pacific Nature and Climate</span>
-            </div>
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+            <span class="font-serif font-bold text-base">Asia-Pacific Nature and Climate</span>
             <p class="text-xs sm:text-sm text-sky-100">
-                Biodiversity Loss and Climate Change in the Asia-Pacific • By <strong class="text-white">Kierby T. Amolato</strong>
+                Biodiversity Loss and Climate Change in the Asia-Pacific • Created by <strong class="text-white">Kierby T. Amolato</strong>
             </p>
         </div>
     </footer>
@@ -828,9 +830,9 @@
             for (var i = 0; i < buttons.length; i++) {
                 var el = document.getElementById('metric-' + buttons[i]);
                 if (buttons[i] === topic) {
-                    el.className = 'px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-earthBlue text-white transition-colors';
+                    el.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-earthBlue text-white transition-colors';
                 } else {
-                    el.className = 'px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-skyTint text-earthBlue border border-sky-200 hover:bg-sky-100 transition-colors';
+                    el.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-skyTint text-earthBlue border border-sky-200 hover:bg-sky-100 transition-colors';
                 }
             }
 
@@ -851,4 +853,3 @@
     </script>
 </body>
 </html>
-
